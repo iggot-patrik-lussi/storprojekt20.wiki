@@ -1,0 +1,3 @@
+Förra veckan var jag sjuk så jag hann inte göra något då.
+Men denna veckan har jag fixat mina databaser och börjat göra min main page för min movie review hemsid.
+Jag har gjort så att man kan lägga till recensioner och efter det ska man kunna välja vilken film man vill skriva en recension till. Detta ska jag uppnå genom att hitta en stor databas med många filmer så användarna ska kunna välja bland många filmer. Om jag har tid över ska jag även lägga till en funktion som tillåter användare att lägga till egna filmer som sen måste bli godkända av en admin.
