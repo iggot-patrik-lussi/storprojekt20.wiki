@@ -1,0 +1,1 @@
+Jag har ändrat lite grejer och fixat en main page där man kan välja att antingen kolla på andras film reviews eller kolla på sina egna och skriva egna reviews. Nästa vecka vill jag bygga vidare på main page och att lägga till och modifiera reviews. 
